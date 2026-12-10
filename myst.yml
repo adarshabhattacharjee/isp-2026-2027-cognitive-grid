@@ -19,7 +19,7 @@ project:
        roles:
          - conceptualization
          - writing - original draft
-   keywords:
+  keywords:
      - E11
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.

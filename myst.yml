@@ -9,25 +9,25 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-   authors:
-     - name: Adarsha
-         given: Ada
-         family: Lovelace
-       orcid: 0009-0003-6716-1781
-       affiliations:
-         - Manipal Institute of Technology
-       email: bhattacharjeeadarsha@gmail.com
-       corresponding: true
-       roles:
-         - conceptualization
-         - writing - original draft
-   keywords:
-     - keyword one
+  authors:
+    - name: Adarsha
+        given: Ada
+        family: Lovelace
+      orcid: 0009-0003-6716-1781
+      affiliations:
+        - Manipal Institute of Technology
+      email: bhattacharjeeadarsha@gmail.com
+      corresponding: true
+      roles:
+        - conceptualization
+        - writing - original draft
+ keywords:
+    - keyword one
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
-  bibliography:
-    - bib.bib
-  options:
+ bibliography:
+   - bib.bib
+ options:
     # Written by `oak bootstrap`: the edition this paper belongs to.
-    oaktree-sapling:
-      edition: isp-2026-2027
+   oaktree-sapling:
+     edition: isp-2026-2027

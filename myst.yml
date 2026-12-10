@@ -10,7 +10,9 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-author
   authors:
-    - name: Adarsha
+    - name:
+        given: Adarsha
+        family: Bhattacharjee
       orcid: 0009-0003-6716-1781
       affiliations:
         - Manipal Institute of Technology

@@ -23,9 +23,9 @@ project:
       - E11
     #   - keyword two
     # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
-  bibliography:
-    - bib.bib
-  options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
-    oaktree-sapling:
-      edition: isp-2026-2027
+bibliography:
+  - bib.bib
+options:
+  # Written by `oak bootstrap`: the edition this paper belongs to.
+  oaktree-sapling:
+    edition: isp-2026-2027

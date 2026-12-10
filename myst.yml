@@ -8,13 +8,13 @@ project:
   id: isp-2026-2027-cognitive-grid
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
-   Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-   authors:
-     - name: Adarsha 
-       orcid: 0009-0003-6716-1781
-       affiliations:
-         - Manipal Institute of Technology
-       email: bhattacharjeeadarsha@gmail.com
+  Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
+  authors:
+    - name: Adarsha 
+      orcid: 0009-0003-6716-1781
+      affiliations:
+        - Manipal Institute of Technology
+      email: bhattacharjeeadarsha@gmail.com
   #     corresponding: true
   #     roles:
   #       - conceptualization

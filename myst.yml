@@ -10,14 +10,14 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
   Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   authors:
-    - name: Adarsha 
+      name: Adarsha 
       orcid: 0009-0003-6716-1781
       affiliations:
         - Manipal Institute of Technology
       email: bhattacharjeeadarsha@gmail.com
-       corresponding: true
-       roles:
-         - conceptualization
+      corresponding: true
+      roles:
+          - conceptualization
          - writing - original draft
     keywords:
       - E11

@@ -22,12 +22,11 @@ project:
 
   keywords:
     - keyword one
-      #   - keyword two
-      # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
-bibliography:
-  - bib.bib
+    #   - keyword two
+    # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+  bibliography:
+    - bib.bib
 
-options:
-  oaktree-sapling:
-    edition: isp-2026-2027
-
+  options:
+    oaktree-sapling:
+      edition: isp-2026-2027

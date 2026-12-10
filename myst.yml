@@ -1,3 +1,4 @@
+
 version: 1
 
 # Your paper's metadata. Fill in the form below; do not add `extends:`.
@@ -6,26 +7,31 @@ project:
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
   id: isp-2026-2027-cognitive-grid
-  title: E11 Bio 
+  title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
+  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-author
   authors:
-     - name: Adarsha Bhattacharjee
-       orcid: 0009-0003-6716-1781
-       affiliations:
-         - Manipal Institute Of Technology 
-       email: bhattacharjeeadarsha@gmail.com 
-       corresponding: true
-       roles:
-         - conceptualization
-         - writing - original draft
+    - name:
+        given: Adarsha
+        family: Bhattacharjee
+      orcid: 0009-0003-6716-1781
+      affiliations:
+        - Manipal Institute of Technology
+      email: bhattacharjeeadarsha@gmail.com
+      corresponding: true
+      roles:
+        - conceptualization
+        - writing - original draft
+
   keywords:
-     - E11
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+    - keyword one
+    #   - keyword two
+    # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+
   bibliography:
     - bib.bib
+
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
     oaktree-sapling:
       edition: isp-2026-2027
+

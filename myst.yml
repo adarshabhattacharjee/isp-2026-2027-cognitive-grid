@@ -15,14 +15,14 @@ project:
       affiliations:
         - Manipal Institute of Technology
       email: bhattacharjeeadarsha@gmail.com
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  keywords:
-     - E11
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+       corresponding: true
+       roles:
+         - conceptualization
+         - writing - original draft
+    keywords:
+      - E11
+    #   - keyword two
+    # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
   options:
